@@ -10,6 +10,7 @@ extends CharacterBody2D
 @onready var restartButton = $Camera2D/Death/MarginContainer/VBoxContainer/Restart
 @onready var dialogueDection : Area2D = $DialogueDetector
 @onready var heyBubble = $Camera2D/Heybubble
+@export var brume: Brume
 
 @onready var list_dialogues = {
 	"test": DialogueTest.new(),
@@ -218,3 +219,20 @@ func _on_back_pressed() -> void:
 func _on_restart_pressed() -> void:
 	Globals.speedrun_time = 0
 	get_tree().change_scene_to_file("res://scenes/Game.tscn")
+
+
+func _on_brume_detec_body_entered(body: Node2D) -> void:
+	if(body == self):
+		brume.start()
+
+func _on_brume_col_body_entered(body: Node2D) -> void:
+	if(body == self):
+		if(!dead):
+			dead = true
+			paused = false
+			speedrun.shouldcontinue = false
+			if(Globals.have_finish_game == "true"):
+				sprite.play("death_golden")
+			else:
+				sprite.play("death")
+			restartButton.grab_focus()

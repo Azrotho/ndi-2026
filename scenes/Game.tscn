@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://xoaqxmld3rgw" path="res://scenes/ionicplatform.tscn" id="12_1hwa0"]
 [ext_resource type="AudioStream" uid="uid://d2jslmekaecrj" path="res://assets/musics/zone3.ogg" id="12_4egmg"]
 [ext_resource type="Texture2D" uid="uid://b2hbwualkq0y4" path="res://assets/sprites/portal.png" id="13_kxm21"]
+[ext_resource type="PackedScene" uid="uid://bblapb2bf2yf6" path="res://scenes/Brume.tscn" id="15_r7sob"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7yvub"]
 texture = ExtResource("2_aqlxo")
@@ -837,14 +838,21 @@ sources/0 = SubResource("TileSetAtlasSource_xwt51")
 [sub_resource type="CircleShape2D" id="CircleShape2D_55bry"]
 radius = 42.0119
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r7sob"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xnmxt"]
+size = Vector2(656, 20)
+
 [node name="Game" type="Node2D" unique_id=1920912432]
 position = Vector2(-6, 0)
 script = ExtResource("1_it4b4")
 metadata/_edit_vertical_guides_ = [-795.0]
 
-[node name="Player" parent="." unique_id=888101283 instance=ExtResource("1_vrqpk")]
+[node name="Player" parent="." unique_id=888101283 node_paths=PackedStringArray("brume") instance=ExtResource("1_vrqpk")]
 z_index = 10
 position = Vector2(-116, -219)
+brume = NodePath("../Brume")
 
 [node name="Midground" type="TileMap" parent="." unique_id=1230061671]
 z_index = 3
@@ -1114,9 +1122,29 @@ layer_0/tile_data = PackedInt32Array(-17760217, 0, 0)
 position = Vector2(634, -4324)
 shape = SubResource("CircleShape2D_55bry")
 
+[node name="Brume" parent="." unique_id=1212768864 instance=ExtResource("15_r7sob")]
+z_index = 1000
+position = Vector2(138, 654)
+scale = Vector2(50.525, 50.525)
+
+[node name="BrumeCol" type="Area2D" parent="Brume" unique_id=219116107]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Brume/BrumeCol" unique_id=668034983]
+shape = SubResource("RectangleShape2D_r7sob")
+
+[node name="BrumeDetec" type="Area2D" parent="." unique_id=895108093]
+position = Vector2(-138, -404)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BrumeDetec" unique_id=1682917766]
+z_index = 1000
+shape = SubResource("RectangleShape2D_xnmxt")
+debug_color = Color(0.99966425, 0, 0.12042982, 0.41960785)
+
 [connection signal="body_entered" from="MusicZone1" to="." method="_on_music_zone_1_body_entered"]
 [connection signal="body_exited" from="MusicZone1" to="." method="_on_music_zone_1_body_exited"]
 [connection signal="body_entered" from="MusicZone2" to="." method="_on_music_zone_2_body_entered"]
 [connection signal="body_exited" from="MusicZone2" to="." method="_on_music_zone_2_body_exited"]
 [connection signal="body_entered" from="MusicZone3" to="." method="_on_music_zone_3_body_entered"]
 [connection signal="body_exited" from="MusicZone3" to="." method="_on_music_zone_3_body_exited"]
+[connection signal="body_entered" from="Brume/BrumeCol" to="Player" method="_on_brume_col_body_entered"]
+[connection signal="body_entered" from="BrumeDetec" to="Player" method="_on_brume_detec_body_entered"]

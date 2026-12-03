@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bblapb2bf2yf6"]
+
+[ext_resource type="Script" uid="uid://cet5sbn3ux3r1" path="res://scripts/brume.gd" id="1_nyfw3"]
+[ext_resource type="Texture2D" uid="uid://bw8v5j7iukdpi" path="res://assets/sprites/Brume.png" id="1_t54et"]
+
+[node name="Brume" type="Node2D" unique_id=1212768864]
+script = ExtResource("1_nyfw3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=684248912]
+texture_filter = 1
+texture = ExtResource("1_t54et")
