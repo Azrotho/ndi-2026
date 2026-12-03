@@ -204,6 +204,11 @@ position = Vector2(0, 28)
 scale = Vector2(0.677778, 0.677778)
 texture = ExtResource("1_t5dyl")
 
+[node name="MainTitle2" type="Sprite2D" parent="." unique_id=769306210]
+position = Vector2(0, -2)
+scale = Vector2(0.60925925, 0.60925925)
+texture = ExtResource("1_t5dyl")
+
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/Credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/Quit" to="." method="_on_quit_pressed"]
