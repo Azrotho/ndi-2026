@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="NDI2026"
+run/main_scene="uid://b1g14oiqh2l11"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Globals="*uid://bldp4tal5pvff"
 
 [display]
 

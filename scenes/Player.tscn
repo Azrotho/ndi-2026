@@ -1,0 +1,371 @@
+[gd_scene load_steps=37 format=3 uid="uid://bw8m1nn8wowg"]
+
+[ext_resource type="Texture2D" uid="uid://63uvao6b32ue" path="res://assets/sprites/poisson anime.png" id="1_62pf0"]
+[ext_resource type="Script" uid="uid://bgsxk5gs3yrcl" path="res://scripts/player.gd" id="1_hotut"]
+[ext_resource type="Texture2D" uid="uid://xl56uj7dqg37" path="res://assets/icons/YouPopped.png" id="2_32w6w"]
+[ext_resource type="FontFile" uid="uid://chnwifgi16t1i" path="res://assets/font/Daydream.ttf" id="3_o40ut"]
+[ext_resource type="Texture2D" uid="uid://chpc3jixvmsxj" path="res://assets/sprites/dialoguebubble.png" id="4_iriv4"]
+[ext_resource type="Script" uid="uid://27ymxkacwr07" path="res://scripts/speedrun_timer.gd" id="6_wtmk4"]
+[ext_resource type="Texture2D" uid="uid://y218xi2ugmgo" path="res://assets/sprites/timer.png" id="7_fd254"]
+[ext_resource type="FontFile" uid="uid://t0vfloe6cpwg" path="res://assets/font/batFont.ttf" id="8_4lwhh"]
+[ext_resource type="Texture2D" uid="uid://4ys1hc0wawh5" path="res://assets/sprites/heybubble.png" id="8_t780f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1tyn"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12gic"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o5mxq"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qyuum"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtoy5"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(64, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3a5au"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(80, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnrc8"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xudt2"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlc6y"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xtewn"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(48, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl32g"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(64, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dpmv8"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(80, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bvnl"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_11frh"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k26yv"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2adun"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svh2n"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ay8f"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ubl05"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upi40"]
+atlas = ExtResource("1_62pf0")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s1qjo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y1tyn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12gic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o5mxq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qyuum")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vtoy5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3a5au")
+}],
+"loop": false,
+"name": &"death",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnrc8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xudt2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dlc6y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xtewn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vl32g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dpmv8")
+}],
+"loop": false,
+"name": &"death_golden",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0bvnl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_11frh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k26yv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2adun")
+}],
+"loop": true,
+"name": &"default",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_svh2n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ay8f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ubl05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upi40")
+}],
+"loop": true,
+"name": &"default_golden",
+"speed": 7.0
+}]
+
+[sub_resource type="FontVariation" id="FontVariation_dgcgn"]
+base_font = ExtResource("3_o40ut")
+
+[sub_resource type="LabelSettings" id="LabelSettings_qyegl"]
+font = SubResource("FontVariation_dgcgn")
+font_size = 20
+shadow_size = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_hsb7g"]
+font = ExtResource("8_4lwhh")
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_1e02l"]
+font = ExtResource("8_4lwhh")
+outline_size = 2
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5sa1l"]
+size = Vector2(13, 13.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iiitl"]
+size = Vector2(12, 14)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_hotut")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 4
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_s1qjo")
+autoplay = "default"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(4, 4)
+
+[node name="Death" type="Node2D" parent="Camera2D"]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="Camera2D/Death"]
+z_index = 1
+offset_left = -144.0
+offset_top = -81.0
+offset_right = 144.0
+offset_bottom = 81.0
+color = Color(0.0941176, 0.0941176, 0.0941176, 0.772549)
+
+[node name="YouPopped" type="Sprite2D" parent="Camera2D/Death"]
+z_index = 20
+position = Vector2(0, -43.84)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_32w6w")
+
+[node name="MarginContainer" type="MarginContainer" parent="Camera2D/Death"]
+z_index = 999
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -97.0
+offset_top = 13.0
+offset_right = 291.0
+offset_bottom = 79.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+
+[node name="VBoxContainer" type="HBoxContainer" parent="Camera2D/Death/MarginContainer"]
+layout_mode = 2
+
+[node name="Restart" type="Button" parent="Camera2D/Death/MarginContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Restart"
+
+[node name="Back" type="Button" parent="Camera2D/Death/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Back to main menu"
+
+[node name="Pause" type="ColorRect" parent="Camera2D"]
+visible = false
+z_index = 15
+offset_left = -144.0
+offset_top = -81.0
+offset_right = 144.0
+offset_bottom = 81.0
+size_flags_horizontal = 3
+size_flags_vertical = 11
+color = Color(0.180005, 0.180005, 0.180005, 0.470588)
+
+[node name="Label" type="Label" parent="Camera2D/Pause"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 88.0
+offset_top = 26.0
+offset_right = 195.0
+offset_bottom = 53.0
+text = "PAUSE"
+label_settings = SubResource("LabelSettings_qyegl")
+
+[node name="MarginContainer" type="MarginContainer" parent="Camera2D/Pause"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.0
+offset_top = 13.0
+offset_right = 119.0
+offset_bottom = 79.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Camera2D/Pause/MarginContainer"]
+layout_mode = 2
+
+[node name="Resume" type="Button" parent="Camera2D/Pause/MarginContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+text = "Resume"
+
+[node name="Back" type="Button" parent="Camera2D/Pause/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Back to main menu"
+
+[node name="Dialogue" type="ColorRect" parent="Camera2D"]
+z_index = 12
+offset_left = -144.0
+offset_top = -81.0
+offset_right = 144.0
+offset_bottom = 81.0
+size_flags_vertical = 3
+color = Color(0.180392, 0.180392, 0.180392, 0.470588)
+
+[node name="Dialoguebubble" type="Sprite2D" parent="Camera2D/Dialogue"]
+z_index = 13
+texture_filter = 1
+position = Vector2(143.5, 123.125)
+scale = Vector2(4.14063, 4.14063)
+texture = ExtResource("4_iriv4")
+
+[node name="Text" type="Label" parent="Camera2D/Dialogue/Dialoguebubble"]
+z_index = 14
+offset_left = -26.2038
+offset_top = -3.41132
+offset_right = 93.7962
+offset_bottom = 19.5887
+scale = Vector2(0.2, 0.2)
+text = "<PLACEHOLDER>"
+label_settings = SubResource("LabelSettings_hsb7g")
+
+[node name="Speedrun" type="Node2D" parent="Camera2D"]
+position = Vector2(-45, -23)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("6_wtmk4")
+
+[node name="Timer" type="Sprite2D" parent="Camera2D/Speedrun"]
+position = Vector2(-64, -60)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("7_fd254")
+
+[node name="Label" type="Label" parent="Camera2D/Speedrun"]
+z_index = 60
+offset_left = -138.143
+offset_top = -70.4285
+offset_right = -74.1426
+offset_bottom = -47.4285
+text = "0000:00"
+label_settings = SubResource("LabelSettings_1e02l")
+
+[node name="Heybubble" type="Sprite2D" parent="Camera2D"]
+visible = false
+z_index = 900
+texture_filter = 1
+position = Vector2(8, -17)
+scale = Vector2(2, 2)
+texture = ExtResource("8_t780f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+z_index = 60
+shape = SubResource("RectangleShape2D_5sa1l")
+
+[node name="DialogueDetector" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueDetector"]
+shape = SubResource("RectangleShape2D_iiitl")
+debug_color = Color(0.852616, 0, 0.425221, 0.42)
+
+[connection signal="pressed" from="Camera2D/Death/MarginContainer/VBoxContainer/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Camera2D/Death/MarginContainer/VBoxContainer/Back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Camera2D/Pause/MarginContainer/VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Camera2D/Pause/MarginContainer/VBoxContainer/Back" to="." method="_on_back_pressed"]
