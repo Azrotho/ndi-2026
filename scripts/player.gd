@@ -65,6 +65,7 @@ func _physics_process(delta: float) -> void:
 			if position.y > maxHeight +132:
 				dead = true
 				paused = false
+				brume.stop()
 				speedrun.shouldcontinue = false
 				if(Globals.have_finish_game == "true"):
 					sprite.play("death_golden")
@@ -126,6 +127,7 @@ func _process(_delta: float) -> void:
 	if(position.y > -150 and not dead):
 		dead = true
 		paused = false
+		brume.stop()
 		speedrun.shouldcontinue = false
 		if(Globals.have_finish_game == "true"):
 			sprite.play("death_golden")
@@ -153,6 +155,7 @@ func _process(_delta: float) -> void:
 	if inDialogue:
 		text.text = actualText
 		dialogue.show()
+		brume.pause()
 		Engine.time_scale = 1
 		if(currentDialogue.getDialogue()[textIndex]["type"] == "message"):
 			if(timeSinceLastLetter >= deltaEveryLetter):
@@ -177,6 +180,7 @@ func _process(_delta: float) -> void:
 				actualText = ""
 				timeSinceLastLetter = 0
 	else:
+		brume.unpause()
 		if(!paused and !dead):
 			Engine.time_scale = 1
 		dialogue.hide()
@@ -230,6 +234,7 @@ func _on_brume_col_body_entered(body: Node2D) -> void:
 		if(!dead):
 			dead = true
 			paused = false
+			brume.stop()
 			speedrun.shouldcontinue = false
 			if(Globals.have_finish_game == "true"):
 				sprite.play("death_golden")
