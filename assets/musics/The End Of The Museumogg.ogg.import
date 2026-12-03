@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://crrwgtj42l2el"
+path="res://.godot/imported/The End Of The Museumogg.ogg-f65e11b7504dc4e10c9d910b8f1b4ae5.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/musics/The End Of The Museumogg.ogg"
+dest_files=["res://.godot/imported/The End Of The Museumogg.ogg-f65e11b7504dc4e10c9d910b8f1b4ae5.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
