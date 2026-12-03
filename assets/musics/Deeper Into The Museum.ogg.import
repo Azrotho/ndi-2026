@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bfjq0du85kccs"
+path="res://.godot/imported/Deeper Into The Museum.ogg-38b4284c346c018742d05b22bf2c1a6e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/musics/Deeper Into The Museum.ogg"
+dest_files=["res://.godot/imported/Deeper Into The Museum.ogg-38b4284c346c018742d05b22bf2c1a6e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
