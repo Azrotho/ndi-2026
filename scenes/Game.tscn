@@ -9,10 +9,10 @@
 [ext_resource type="PackedScene" uid="uid://bbc1nt5cvwr8o" path="res://scenes/woodplatform.tscn" id="6_elbc2"]
 [ext_resource type="PackedScene" uid="uid://b8rblfcm6apbo" path="res://scenes/RotPlatform.tscn" id="7_it6id"]
 [ext_resource type="PackedScene" uid="uid://oa6qa34y6vxx" path="res://scenes/Pique.tscn" id="8_lh8aq"]
-[ext_resource type="AudioStream" uid="uid://bhaxbjoxifgn4" path="res://assets/musics/zone1.ogg" id="10_f3iyr"]
-[ext_resource type="AudioStream" uid="uid://dr5jxnvnsc006" path="res://assets/musics/zone2.ogg" id="11_841tf"]
+[ext_resource type="AudioStream" uid="uid://dnub3irf78kpc" path="res://assets/musics/when_the_past_came_back.ogg" id="10_r7sob"]
+[ext_resource type="AudioStream" uid="uid://bfjq0du85kccs" path="res://assets/musics/Deeper Into The Museum.ogg" id="11_y5y3l"]
 [ext_resource type="PackedScene" uid="uid://xoaqxmld3rgw" path="res://scenes/ionicplatform.tscn" id="12_1hwa0"]
-[ext_resource type="AudioStream" uid="uid://d2jslmekaecrj" path="res://assets/musics/zone3.ogg" id="12_4egmg"]
+[ext_resource type="AudioStream" uid="uid://crrwgtj42l2el" path="res://assets/musics/The End Of The Museumogg.ogg" id="12_vjgi4"]
 [ext_resource type="Texture2D" uid="uid://b2hbwualkq0y4" path="res://assets/sprites/portal.png" id="13_kxm21"]
 [ext_resource type="PackedScene" uid="uid://bblapb2bf2yf6" path="res://scenes/Brume.tscn" id="15_r7sob"]
 
@@ -1093,14 +1093,16 @@ shape = SubResource("RectangleShape2D_b2str")
 debug_color = Color(0.102442, 0.623361, 0.511747, 0.847059)
 
 [node name="MusicOne" type="AudioStreamPlayer" parent="." unique_id=1924315160]
-stream = ExtResource("10_f3iyr")
+stream = ExtResource("10_r7sob")
+volume_db = 7.906
 parameters/looping = true
 
 [node name="MusicTwo" type="AudioStreamPlayer" parent="." unique_id=1334094647]
-stream = ExtResource("11_841tf")
+stream = ExtResource("11_y5y3l")
+volume_db = 8.515
 
 [node name="MusicThree" type="AudioStreamPlayer" parent="." unique_id=1729563284]
-stream = ExtResource("12_4egmg")
+stream = ExtResource("12_vjgi4")
 volume_db = -9.0
 parameters/looping = true
 

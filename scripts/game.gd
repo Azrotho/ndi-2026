@@ -7,13 +7,13 @@ extends Node2D
 func _ready() -> void:
 	MusicTwo.volume_db = -96
 	MusicThree.volume_db = -96
-	MusicOne.volume_db = -9
+	MusicOne.volume_db = 0
 
 	MusicOne.play()
 	MusicTwo.play()
 	MusicThree.play()
 	
-var target_volume_music_one = -9
+var target_volume_music_one = 0
 var target_volume_music_two = -96
 var target_volume_music_three = -96
 var fade_speed = 8.0
@@ -38,7 +38,7 @@ func _process(delta: float) -> void:
 func _on_music_zone_1_body_entered(_body: Node2D) -> void:
 	# Set target volume to fade in music 1
 	if(_body.name == "Player"):
-		target_volume_music_one = -9
+		target_volume_music_one = 0
 
 @warning_ignore("unused_signal")
 func _on_music_zone_1_body_exited(_body: Node2D) -> void:
@@ -50,7 +50,7 @@ func _on_music_zone_1_body_exited(_body: Node2D) -> void:
 func _on_music_zone_2_body_entered(_body: Node2D) -> void:
 	# Set target volume to fade in music 2
 	if(_body.name == "Player"):
-		target_volume_music_two = -9
+		target_volume_music_two = 0
 
 func _on_music_zone_2_body_exited(_body: Node2D) -> void:
 	# Set target volume to fade out music 2
@@ -60,7 +60,7 @@ func _on_music_zone_2_body_exited(_body: Node2D) -> void:
 func _on_music_zone_3_body_entered(_body: Node2D) -> void:
 	# Set target volume to fade in music 3
 	if(_body.name == "Player"):
-		target_volume_music_three = -12
+		target_volume_music_three = 0
 
 func _on_music_zone_3_body_exited(_body: Node2D) -> void:
 	# Set target volume to fade out music 3
