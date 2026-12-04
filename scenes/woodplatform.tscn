@@ -1,18 +1,18 @@
-[gd_scene load_steps=3 format=3 uid="uid://bbc1nt5cvwr8o"]
+[gd_scene format=3 uid="uid://bbc1nt5cvwr8o"]
 
 [ext_resource type="Texture2D" uid="uid://heauyiq2hjbx" path="res://assets/sprites/Sprite-0006.png" id="1_6yi7x"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_squ2f"]
 size = Vector2(32, 6)
 
-[node name="woodplatform" type="AnimatableBody2D"]
+[node name="woodplatform" type="AnimatableBody2D" unique_id=1446543457]
 z_index = 3
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1255056918]
 texture = ExtResource("1_6yi7x")
 region_enabled = true
 region_rect = Rect2(63.6298, 165.673, 32.0473, 6.8378)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1647572942]
 shape = SubResource("RectangleShape2D_squ2f")
 one_way_collision = true

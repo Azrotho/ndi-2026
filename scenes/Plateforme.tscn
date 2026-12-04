@@ -1,20 +1,20 @@
-[gd_scene load_steps=3 format=3 uid="uid://rtd43mvtf5if"]
+[gd_scene format=3 uid="uid://rtd43mvtf5if"]
 
-[ext_resource type="Texture2D" uid="uid://heauyiq2hjbx" path="res://assets/sprites/Sprite-0006.png" id="1_6yvhm"]
+[ext_resource type="Texture2D" uid="uid://h6gkt6e3lk00" path="res://assets/sprites/game/gameSpriteSheet.png" id="1_ne411"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_swmef"]
-size = Vector2(31, 6)
+size = Vector2(32.5, 6)
 
-[node name="metal moving platform" type="AnimatableBody2D"]
+[node name="metal moving platform" type="AnimatableBody2D" unique_id=606842918]
 z_index = 4
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-texture = ExtResource("1_6yvhm")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1306902624]
+texture = ExtResource("1_ne411")
 region_enabled = true
-region_rect = Rect2(79.0331, 244.396, 36.7991, 9.49652)
+region_rect = Rect2(63.69316, 38.291786, 31.540604, 5.4146996)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1700486140]
 z_index = 4
-position = Vector2(-1, 0)
+position = Vector2(-0.25, 0)
 shape = SubResource("RectangleShape2D_swmef")
 one_way_collision = true
