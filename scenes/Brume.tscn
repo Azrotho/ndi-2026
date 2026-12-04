@@ -9,3 +9,83 @@ script = ExtResource("1_nyfw3")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=684248912]
 texture_filter = 1
 texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=150682288]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D" unique_id=1061787035]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D" unique_id=365622920]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=208471281]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1693783390]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1037834590]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1194280246]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=804131970]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=980291658]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=628399406]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=2106798434]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=203510940]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1386408523]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=1605942068]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=549766826]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D/Sprite2D" unique_id=900618963]
+texture_filter = 1
+position = Vector2(32, 0)
+texture = ExtResource("1_t54et")
