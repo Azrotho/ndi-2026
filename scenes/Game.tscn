@@ -792,6 +792,7 @@ position = Vector2(-138, -404)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BrumeDetec" unique_id=1682917766]
 z_index = 1000
+position = Vector2(-18, 76)
 shape = SubResource("RectangleShape2D_xnmxt")
 debug_color = Color(0.99966425, 0, 0.12042982, 0.41960785)
 
