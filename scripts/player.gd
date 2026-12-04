@@ -22,7 +22,13 @@ extends CharacterBody2D
 	"DialoguePanneau5" : Panneau5Dialogue.new(),
 	"DialoguePanneau6" : Panneau6Dialogue.new(),
 	"DialoguePanneau7" : Panneau7Dialogue.new(),
-	"DialogueRobotOeuf" : RobotOeufDialogue.new()
+	"DialogueRobotOeuf" : RobotOeufDialogue.new(),
+	"DialogueRobot" : RobotDialogue.new(),
+	"DialogueChaise" : ChaiseDialogue.new(),
+	"DialogueClonnage" : ClonnageDialogue.new(),
+	"DialogueCapsule": CapsuleDialogue.new(),
+	"DialoguePortail": PortailDialogue.new()
+	
 }
 
 

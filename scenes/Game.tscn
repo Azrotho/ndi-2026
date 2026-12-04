@@ -14,6 +14,7 @@
 [ext_resource type="AudioStream" uid="uid://crrwgtj42l2el" path="res://assets/musics/The End Of The Museumogg.ogg" id="12_vjgi4"]
 [ext_resource type="Texture2D" uid="uid://b2hbwualkq0y4" path="res://assets/sprites/portal.png" id="13_kxm21"]
 [ext_resource type="PackedScene" uid="uid://bblapb2bf2yf6" path="res://scenes/Brume.tscn" id="15_r7sob"]
+[ext_resource type="Texture2D" uid="uid://cb1l4frsyhtfr" path="res://assets/sprites/inventionsMuseum/dumb_inventions.png" id="15_y5y3l"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7yvub"]
 texture = ExtResource("2_aqlxo")
@@ -476,7 +477,7 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_athht"]
-size = Vector2(25, 33.125)
+size = Vector2(102.375, 58.28125)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ixvlq"]
 size = Vector2(1063, 1014.999)
@@ -587,7 +588,7 @@ metadata/_edit_vertical_guides_ = [-795.0]
 
 [node name="Player" parent="." unique_id=888101283 node_paths=PackedStringArray("brume") instance=ExtResource("1_vrqpk")]
 z_index = 4096
-position = Vector2(-484, -205)
+position = Vector2(-481, -203)
 brume = NodePath("../Brume")
 
 [node name="Midground" type="TileMap" parent="." unique_id=1230061671]
@@ -639,21 +640,21 @@ position = Vector2(46, -681)
 libraries/ = SubResource("AnimationLibrary_p40xc")
 autoplay = &"move"
 
-[node name="DialogueRobotCasse" type="Area2D" parent="." unique_id=1809240520]
+[node name="DialogueRobot" type="Area2D" parent="." unique_id=1809240520]
 z_index = 505
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueRobotCasse" unique_id=1419058623]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueRobot" unique_id=1419058623]
 z_index = 275
-position = Vector2(-257.5, -219.5)
+position = Vector2(-288, -217)
 shape = SubResource("RectangleShape2D_athht")
 debug_color = Color(0.968627, 0.0941176, 0.4, 0.447059)
 
-[node name="DialoguePanneau5" type="Area2D" parent="." unique_id=115085363]
+[node name="DialogueClonnage" type="Area2D" parent="." unique_id=115085363]
 z_index = 505
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DialoguePanneau5" unique_id=1051701913]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueClonnage" unique_id=1051701913]
 z_index = 275
-position = Vector2(43, -3091)
+position = Vector2(-158, -1165)
 shape = SubResource("RectangleShape2D_athht")
 debug_color = Color(0.968627, 0.0941176, 0.4, 0.447059)
 
@@ -666,30 +667,30 @@ position = Vector2(-116, -3572)
 shape = SubResource("RectangleShape2D_athht")
 debug_color = Color(0.968627, 0.0941176, 0.4, 0.447059)
 
-[node name="DialoguePanneau1" type="Area2D" parent="." unique_id=1261967649]
+[node name="DialogueChaise" type="Area2D" parent="." unique_id=1261967649]
 z_index = 505
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DialoguePanneau1" unique_id=1651396834]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueChaise" unique_id=1651396834]
 z_index = 275
-position = Vector2(-31, -346)
+position = Vector2(-419.375, -1003.8594)
 shape = SubResource("RectangleShape2D_athht")
 debug_color = Color(0.968627, 0.0941176, 0.4, 0.447059)
 
-[node name="DialoguePanneau3" type="Area2D" parent="." unique_id=811894588]
+[node name="DialoguePortail" type="Area2D" parent="." unique_id=811894588]
 z_index = 505
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DialoguePanneau3" unique_id=1500085513]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialoguePortail" unique_id=1500085513]
 z_index = 275
-position = Vector2(22, -1832)
+position = Vector2(-10.1875, -2827)
 shape = SubResource("RectangleShape2D_athht")
 debug_color = Color(0.968627, 0.0941176, 0.4, 0.447059)
 
-[node name="DialoguePanneau4" type="Area2D" parent="." unique_id=1495789499]
+[node name="DialogueCapsule" type="Area2D" parent="." unique_id=1495789499]
 z_index = 505
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DialoguePanneau4" unique_id=764336230]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueCapsule" unique_id=764336230]
 z_index = 275
-position = Vector2(54, -2488)
+position = Vector2(-33, -1970)
 shape = SubResource("RectangleShape2D_athht")
 debug_color = Color(0.968627, 0.0941176, 0.4, 0.447059)
 
@@ -826,6 +827,67 @@ scale = Vector2(0.8212893, 0.82130116)
 [node name="Portal" type="Sprite2D" parent="." unique_id=1825648846]
 position = Vector2(126, -2825)
 texture = ExtResource("13_kxm21")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1371268266]
+position = Vector2(-289, -208)
+scale = Vector2(2.3750007, 2.3750007)
+texture = ExtResource("15_y5y3l")
+region_enabled = true
+region_rect = Rect2(0, 0, 16.450012, 18.32547)
+
+[node name="DumbInventions" type="Sprite2D" parent="." unique_id=331321026]
+position = Vector2(-420, -989)
+texture = ExtResource("15_y5y3l")
+region_enabled = true
+region_rect = Rect2(34.497833, 0, 27.057434, 36.330196)
+
+[node name="DumbInventions2" type="Sprite2D" parent="." unique_id=383768337]
+position = Vector2(-131, -1175)
+scale = Vector2(2.3421052, 2.3421052)
+texture = ExtResource("15_y5y3l")
+region_enabled = true
+region_rect = Rect2(7.094612, 30.766308, 19.310951, 34.0575)
+
+[node name="DumbInventions3" type="Sprite2D" parent="." unique_id=2064784534]
+position = Vector2(-28, -1968)
+texture = ExtResource("15_y5y3l")
+region_enabled = true
+region_rect = Rect2(34.55239, 44.375057, 25.630913, 38.44636)
+
+[node name="GameSpriteSheet" type="Sprite2D" parent="." unique_id=590917896]
+position = Vector2(-266, -216)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_y5y3l")
+region_enabled = true
+region_rect = Rect2(50.79915, 18.476488, 10.754143, 27.10528)
+
+[node name="GameSpriteSheet" type="Sprite2D" parent="GameSpriteSheet" unique_id=1129961304]
+position = Vector2(176, -1740.6669)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_y5y3l")
+region_enabled = true
+region_rect = Rect2(50.79915, 18.476488, 10.754143, 27.10528)
+
+[node name="GameSpriteSheet2" type="Sprite2D" parent="." unique_id=2053919493]
+position = Vector2(-392, -1001)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_y5y3l")
+region_enabled = true
+region_rect = Rect2(50.79915, 18.476488, 10.754143, 27.10528)
+
+[node name="GameSpriteSheet3" type="Sprite2D" parent="." unique_id=1788314495]
+position = Vector2(-175, -1163)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_y5y3l")
+region_enabled = true
+region_rect = Rect2(50.79915, 18.476488, 10.754143, 27.10528)
+
+[node name="GameSpriteSheet4" type="Sprite2D" parent="." unique_id=565309029]
+position = Vector2(-51, -1974.0001)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_y5y3l")
+region_enabled = true
+region_rect = Rect2(50.79915, 18.476488, 10.754143, 27.10528)
 
 [connection signal="body_entered" from="MusicZone1" to="." method="_on_music_zone_1_body_entered"]
 [connection signal="body_exited" from="MusicZone1" to="." method="_on_music_zone_1_body_exited"]
