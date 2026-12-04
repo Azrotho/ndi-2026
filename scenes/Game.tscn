@@ -815,10 +815,9 @@ shape = SubResource("RectangleShape2D_ixvlq")
 debug_color = Color(0.662745, 0.513726, 0, 0.847059)
 
 [node name="MusicZone2" type="Area2D" parent="." unique_id=784171534]
-visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MusicZone2" unique_id=2073332699]
-position = Vector2(214, -2354)
+position = Vector2(-93, -1783)
 shape = SubResource("RectangleShape2D_s8vjx")
 debug_color = Color(0.975379, 0.10657, 0.30202, 0.847059)
 
